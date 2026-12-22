@@ -42,6 +42,8 @@ redirect_from:
 
 * **IMS International Conference on Statistics and Data Science (ICSDS)** (Split, Croatia, December 2026) - *Invited*  
 
+* **WIAS, Seminar on Modern Methods in Applied Stochastics and Nonparametric Statistics** (Berlin, November 2026) - *Internal*  
+
 * **UA Ruhr Probability Seminar** (Bochum, October 2025) - *Invited*  
 
 * **Doktorand:innentreffen der Stochastik 2025** (Mannheim, August 2025) - *Contributed*  
@@ -52,6 +54,8 @@ redirect_from:
 * **German Probability and Statistic Days (GPSD)** (Dresden, March 2025) - *Contributed*  
 
 * **SPP 2265: 3rd Workshop on Stochastic Geometry and Point Processes** (Osnabrück, November 2024) - *Invited*  
+
+* **Ruhr University Bochum, Graduate Seminar Probability and Geometry** (October 2024) - *Internal*  
 
 * **Conference on Approximations and Concentration of Measure in High Dimension** (Bielefeld, June 2024) - *Invited*  
 
@@ -67,8 +71,11 @@ redirect_from:
 
 * **IMS International Conference on Statistics and Data Science (ICSDS)**, Split, Croatia (December 2026)
 * **Complexity Theory in Machine Learning**, RICAM, Linz, Austria (November–December 2026)
+* **UA Ruhr Probability Seminar**, TU Dortmund (May 2026)
 * **Benchmarks in Leipzig**, Max Planck Institute for Mathematics in the Sciences, Leipzig (May 2026)
 * **Artificial Intelligence: Probabilistic Concepts** Spring School, Technical University of Darmstadt (March 2026)
+* **UA Ruhr Probability Seminar**, Ruhr University Bochum (January 2026)
+* **SPP 2265: 5th Workshop on Stochastic Geometry and Point Processes**, Ruhr University Bochum (November 2025)
 * **UA Ruhr Probability Seminar**, Bochum (October 2025)
 * **Doktorand:innentreffen der Stochastik 2025**, Mannheim (August 2025)
 * **German Probability and Statistic Days (GPSD)**, University of Dresden (March 2025)
@@ -101,5 +108,9 @@ redirect_from:
   * Host: Prof. Dr. Zakhar Kabluchko
 
 ## Other activities
+
+* **Co-organizer of the [Workshop on Spiking Neural Networks and Biologically Inspired Learning Rules](https://www.wias-berlin.de/workshops/SNN-Workshop2027/)**, WIAS Berlin (May 2027, planned)
+
+* **Coordination of the Geometry of Optimal Transportation reading course**, Ruhr University Bochum (Winter 2025/2026)
 
 * **Evaluation Committee**, Faculty of Mathematics, Ruhr University Bochum
