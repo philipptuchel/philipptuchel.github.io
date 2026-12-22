@@ -40,6 +40,8 @@ redirect_from:
 
 ## Talks
 
+* **IMS International Conference on Statistics and Data Science (ICSDS)** (Split, Croatia, December 2026) - *Invited*  
+
 * **UA Ruhr Probability Seminar** (Bochum, October 2025) - *Invited*  
 
 * **Doktorand:innentreffen der Stochastik 2025** (Mannheim, August 2025) - *Contributed*  
@@ -63,6 +65,8 @@ redirect_from:
 
 ## Conference/Workshop Participation
 
+* **IMS International Conference on Statistics and Data Science (ICSDS)**, Split, Croatia (December 2026)
+* **Complexity Theory in Machine Learning**, RICAM, Linz, Austria (November–December 2026)
 * **Benchmarks in Leipzig**, Max Planck Institute for Mathematics in the Sciences, Leipzig (May 2026)
 * **Artificial Intelligence: Probabilistic Concepts** Spring School, Technical University of Darmstadt (March 2026)
 * **UA Ruhr Probability Seminar**, Bochum (October 2025)
