@@ -109,8 +109,6 @@ redirect_from:
 
 ## Other activities
 
-* **Co-organizer of the [Workshop on Spiking Neural Networks and Biologically Inspired Learning Rules](https://www.wias-berlin.de/workshops/SNN-Workshop2027/)**, WIAS Berlin (May 2027, planned)
-
 * **Coordination of the Geometry of Optimal Transportation reading course**, Ruhr University Bochum (Winter 2025/2026)
 
 * **Evaluation Committee**, Faculty of Mathematics, Ruhr University Bochum
